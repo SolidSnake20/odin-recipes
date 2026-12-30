@@ -1,2 +1,4 @@
 # odin-recipes
-primero projecto para Odin Project
+primer projecto para Odin Project
+
+solo es prueba, nada nuevo
